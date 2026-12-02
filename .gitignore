@@ -1,7 +1,15 @@
-﻿.env
+﻿@'
+*.json
+campanas.json
+comentarios.json
+publicaciones.json
+reacciones.json
+usuarios.json
+.env
 *.env
 *.key
 *.pem
 __pycache__/
 .DS_Store
 Thumbs.db
+'@ | Set-Content -Path "C:\Users\joaqu\OneDrive\Desktop\duoc\bd no relacional\AnexoForma_A\datos\.gitignore" -Encoding UTF8
