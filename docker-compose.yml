@@ -1,0 +1,16 @@
+services:
+  nifi:
+    image: apache/nifi:latest
+    container_name: contentflow-nifi
+    ports:
+      - "8443:8443"
+    environment:
+      SINGLE_USER_CREDENTIALS_USERNAME: admin
+      SINGLE_USER_CREDENTIALS_PASSWORD: ChangeMe123456!
+    volumes:
+      - nifi_state:/opt/nifi/nifi-current/state
+      - nifi_logs:/opt/nifi/nifi-current/logs
+
+volumes:
+  nifi_state:
+  nifi_logs:
